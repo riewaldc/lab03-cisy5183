@@ -1,0 +1,36 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "virtualMachines_vm1_DR_name": {
+            "value": null
+        },
+        "virtualMachines_vm2_DR_name": {
+            "value": null
+        },
+        "bastionHosts_bastion_DR_name": {
+            "value": null
+        },
+        "sshPublicKeys_vm1_DR_key_name": {
+            "value": null
+        },
+        "sshPublicKeys_vm2_DR_key_name": {
+            "value": null
+        },
+        "networkInterfaces_vm1_dr95_name": {
+            "value": null
+        },
+        "publicIPAddresses_vm2_DR_ip_name": {
+            "value": null
+        },
+        "virtualNetworks_vnet_core_DR_name": {
+            "value": null
+        },
+        "networkInterfaces_vm2_dr817_z2_name": {
+            "value": null
+        },
+        "publicIPAddresses_pip_bastion_DR_name": {
+            "value": null
+        }
+    }
+}
